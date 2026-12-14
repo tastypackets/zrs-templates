@@ -19,6 +19,9 @@
       "file": "templates/drizzle-gateway.json"
     },
     {
+      "file": "templates/forgejo.json"
+    },
+    {
       "file": "templates/gitea.json"
     },
     {
