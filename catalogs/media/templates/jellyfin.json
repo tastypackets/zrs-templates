@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "jellyfin",
-  "version": 2,
+  "version": 3,
   "name": "Jellyfin",
   "description": "Media server for your own movies, shows, and music.",
   "about": "Organizes your movies, shows, music, and photos and streams them to browsers, phones, TVs, and set top boxes. The first start opens a setup wizard where you create the admin account and add your libraries. Apps will not find this server by themselves, because the discovery broadcast does not cross a container network. Give them the server's address instead.",
   "upstream": "https://jellyfin.org",
+  "license": "GPL-2.0-only",
   "categories": ["media"],
   "variables": [
     {

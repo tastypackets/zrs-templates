@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "cloudbeaver",
-  "version": 1,
+  "version": 2,
   "name": "CloudBeaver Community",
   "description": "Web-based database manager.",
   "about": "Manage PostgreSQL, MySQL, MariaDB, and other supported databases in your browser. On first start, complete the server setup and create the administrator account. For a database container on this server with a published port, enter host.docker.internal in the connection's Host field and the published host port in its Port field. Ports published only on localhost cannot be reached this way.",
   "upstream": "https://github.com/dbeaver/cloudbeaver",
+  "license": "Apache-2.0",
   "categories": ["development"],
   "variables": [
     {

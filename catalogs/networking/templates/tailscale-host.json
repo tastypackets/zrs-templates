@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "tailscale-host",
-  "version": 1,
+  "version": 2,
   "name": "Tailscale Host",
   "description": "Connects the host and its published services to your Tailscale network.",
   "about": "Access host services through the host's Tailscale IP or MagicDNS name and each service's port. Services must listen on the Tailscale address or all interfaces. Restrict access with tailnet access rules. Tailscale's firewall rules can take precedence over existing host rules. Uses host networking, /dev/net/tun, and NET_ADMIN to manage the host's VPN interface, routes, and firewall rules. Do not run alongside another host Tailscale instance. Remote access stops when Docker stops. This template does not configure an exit node or advertise LAN subnets. Use Tailscale Serve for a single web service with narrower scope.",
   "upstream": "https://tailscale.com",
+  "license": "BSD-3-Clause",
   "categories": ["networking"],
   "variables": [
     {
