@@ -1,0 +1,133 @@
+{
+  "$schema": "https://templates.zrs.dev/v1/zrs-app.schema.json",
+  "format_version": 1,
+  "kind": "container-app",
+  "id": "forgejo",
+  "version": 1,
+  "name": "Forgejo",
+  "description": "Self-hosted Git service with a web UI, issues, and pull requests.",
+  "about": "Forgejo hosts Git repositories, issues, pull requests, and packages. On first start, open the web UI to confirm the database settings (SQLite by default) and create an administrator account.",
+  "upstream": "https://forgejo.org",
+  "license": "GPL-3.0-or-later",
+  "categories": ["development"],
+  "variables": [
+    {
+      "key": "data_dir",
+      "label": "Data folder",
+      "description": "Stores repositories, configuration, uploads, and the SQLite database. Must be writable by the container user (1000:1000 by default).",
+      "type": "path",
+      "required": true,
+      "default": "{{zrs_app_folder}}"
+    },
+    {
+      "key": "web_port",
+      "label": "Web UI port",
+      "description": "Port for the Forgejo web UI and Git over HTTP.",
+      "type": "port",
+      "required": true,
+      "default": 3000
+    },
+    {
+      "key": "ssh_port",
+      "label": "SSH port",
+      "description": "Host port for Git over SSH, unpublished when blank.",
+      "type": "port",
+      "default": 2222
+    },
+    {
+      "key": "domain",
+      "label": "SSH domain",
+      "description": "Hostname or IP address shown in SSH clone URLs.",
+      "type": "text",
+      "placeholder": "192.168.1.20"
+    },
+    {
+      "key": "signups",
+      "label": "Allow self-registration",
+      "description": "Allow visitors to create accounts after installation.",
+      "type": "toggle",
+      "true_value": "false",
+      "false_value": "true",
+      "default": false
+    },
+    {
+      "key": "base_url",
+      "label": "Base URL",
+      "description": "Public URL used for links and HTTP clones, especially behind a reverse proxy.",
+      "type": "text",
+      "placeholder": "https://git.example.com/",
+      "level": "advanced"
+    },
+    {
+      "key": "trusted_proxies",
+      "label": "Trusted reverse proxies",
+      "description": "Comma-separated IP addresses or CIDR ranges trusted to forward client addresses. Defaults to loopback only.",
+      "type": "text",
+      "required": true,
+      "default": "127.0.0.0/8,::1/128",
+      "level": "advanced"
+    },
+    {
+      "key": "require_signin",
+      "label": "Require sign-in to view",
+      "description": "Require sign-in to view pages or use the API.",
+      "type": "toggle",
+      "default": false,
+      "level": "advanced"
+    },
+    {
+      "key": "private_mirrors",
+      "label": "Allow LAN mirrors and migrations",
+      "description": "Allow migrations and mirrors to connect to private network addresses.",
+      "type": "toggle",
+      "default": false,
+      "level": "advanced"
+    },
+    {
+      "key": "timezone",
+      "label": "Timezone",
+      "description": "IANA timezone for the container.",
+      "type": "text",
+      "placeholder": "America/New_York",
+      "level": "advanced"
+    },
+    {
+      "key": "run_as",
+      "label": "Run as user",
+      "description": "Numeric UID:GID, default 1000:1000, with write access to the data folder.",
+      "type": "text",
+      "placeholder": "1000:1000",
+      "level": "advanced"
+    }
+  ],
+  "containers": [
+    {
+      "image": "codeberg.org/forgejo/forgejo:15-rootless",
+      "user": "{{run_as}}",
+      "environment": {
+        "FORGEJO__server__HTTP_PORT": "{{web_port}}",
+        "FORGEJO__server__SSH_DOMAIN": "{{domain}}",
+        "FORGEJO__server__ROOT_URL": "{{base_url}}",
+        "FORGEJO__server__SSH_PORT": "{{ssh_port}}",
+        "FORGEJO__server__SSH_LISTEN_PORT": "2222",
+        "FORGEJO__security__REVERSE_PROXY_TRUSTED_PROXIES": "{{trusted_proxies}}",
+        "FORGEJO__service__DISABLE_REGISTRATION": "{{signups}}",
+        "FORGEJO__service__REQUIRE_SIGNIN_VIEW": "{{require_signin}}",
+        "FORGEJO__migrations__ALLOW_LOCALNETWORKS": "{{private_mirrors}}",
+        "TZ": "{{timezone}}"
+      },
+      "ports": [
+        { "container": "{{web_port}}", "host": "{{web_port}}" },
+        { "container": 2222, "host": "{{ssh_port}}" }
+      ],
+      "mounts": [
+        {
+          "type": "bind",
+          "source": "{{data_dir}}",
+          "target": "/var/lib/gitea"
+        }
+      ],
+      "restart_policy": "unless-stopped"
+    }
+  ]
+}
