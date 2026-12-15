@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "mumble",
-  "version": 1,
+  "version": 2,
   "name": "Mumble",
   "description": "Low latency voice chat server for gaming and group calls.",
   "about": "Voice chat server for the Mumble client. The container builds its config file from the settings on this page every time it starts, so hand edits to that file do not survive a restart. Channels, permissions, and bans are set up from a Mumble client signed in as SuperUser. The server generates its own certificate, so clients ask about an untrusted certificate the first time they connect.",
   "upstream": "https://mumble.info",
+  "license": "BSD-3-Clause",
   "categories": ["gaming", "productivity"],
   "variables": [
     {

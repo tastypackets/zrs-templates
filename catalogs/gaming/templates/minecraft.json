@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "minecraft",
-  "version": 1,
+  "version": 2,
   "name": "Minecraft",
   "description": "Minecraft: Java Edition server.",
   "about": "By default, the container will download the latest version of the vanilla Minecraft: Java Edition server provided by Mojang.",
   "upstream": "https://github.com/itzg/docker-minecraft-server",
+  "license": "proprietary",
   "categories": [
     "gaming"
   ],

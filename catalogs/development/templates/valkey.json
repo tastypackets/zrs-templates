@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "valkey",
-  "version": 2,
+  "version": 3,
   "name": "Valkey",
   "description": "In-memory data store and cache.",
   "about": "In-memory key-value store for caching and queues, compatible with Redis OSS 7.2 clients.",
   "upstream": "https://valkey.io",
+  "license": "BSD-3-Clause",
   "categories": ["development"],
   "variables": [
     {

@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "adguardhome",
-  "version": 1,
+  "version": 2,
   "name": "AdGuard Home",
   "description": "Network-wide ad and tracker blocking DNS server.",
   "about": "Filters DNS queries to block ads and trackers. Configure your router or individual devices to use this server.",
   "upstream": "https://github.com/AdguardTeam/AdGuardHome",
+  "license": "GPL-3.0-only",
   "categories": ["networking", "security"],
   "variables": [
     {

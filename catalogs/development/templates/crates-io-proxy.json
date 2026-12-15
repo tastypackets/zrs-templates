@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "crates-io-proxy",
-  "version": 2,
+  "version": 3,
   "name": "crates.io proxy",
   "description": "Caching proxy for the crates.io registry.",
   "about": "Caches the crates.io sparse index and crate downloads on Linux x86-64. Each Cargo client needs source replacement configured with sparse+<proxy URL>/index/. Serves HTTP without authentication.",
   "upstream": "https://github.com/ravenexp/crates-io-proxy",
+  "license": "MIT OR Apache-2.0",
   "categories": [
     "development"
   ],

@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "tailscale",
-  "version": 2,
+  "version": 3,
   "name": "Tailscale Serve",
   "description": "Shares a web service with devices on your Tailscale network.",
   "about": "For another container, use host.docker.internal and the app's published port. For a host service, use host.docker.internal and the service's port. Use http:// for HTTP, https:// for HTTPS with a valid certificate, or https+insecure:// to skip backend certificate verification. Host services listening only on 127.0.0.1 are unreachable from this container. Follow any Serve enablement link in the logs. From a tailnet device, open the HTTPS hostname shown there without the backend port.",
   "upstream": "https://tailscale.com",
+  "license": "BSD-3-Clause",
   "categories": [
     "networking"
   ],

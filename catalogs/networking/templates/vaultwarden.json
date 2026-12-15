@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "vaultwarden",
-  "version": 2,
+  "version": 3,
   "name": "Vaultwarden",
   "description": "Unofficial password vault server compatible with Bitwarden clients.",
   "about": "Includes a web vault. This container serves HTTP, so use an HTTPS reverse proxy for browser access beyond localhost. Create your first account in the web vault. Recreate the container after changing these settings. For admin access, use HTTPS and an Argon2 PHC string generated with vaultwarden hash, then log in with the original password. Settings saved through the admin page override these template settings.",
   "upstream": "https://github.com/dani-garcia/vaultwarden",
+  "license": "AGPL-3.0-only",
   "categories": ["security"],
   "variables": [
     {
