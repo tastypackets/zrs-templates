@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "minecraft-bedrock",
-  "version": 1,
+  "version": 2,
   "name": "Minecraft Bedrock",
   "description": "Minecraft Bedrock Dedicated Server.",
   "about": "The Bedrock server software is downloaded from Mojang during container startup. Add the server in the \"Servers\" tab using the IP address of the host and the TCP port.",
   "upstream": "https://github.com/itzg/docker-minecraft-bedrock-server",
+  "license": "proprietary",
   "categories": [
     "gaming"
   ],

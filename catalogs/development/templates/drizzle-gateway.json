@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "drizzle-gateway",
-  "version": 1,
+  "version": 2,
   "name": "Drizzle Gateway",
   "description": "Self-hosted Drizzle Studio.",
   "about": "Browse and edit data, explore schemas, and run SQL against your existing databases. For database containers on this server, use host.docker.internal with a published host port that is not bound to localhost.",
   "upstream": "https://gateway.drizzle.team",
+  "license": "NOASSERTION",
   "categories": ["development"],
   "variables": [
     {

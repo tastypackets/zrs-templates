@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "gitea",
-  "version": 2,
+  "version": 3,
   "name": "Gitea",
   "description": "Self-hosted Git service with a web UI, issues, and pull requests.",
   "about": "Git hosting with repositories, issues, pull requests, and package registries. Runs the rootless image, so the service runs as an unprivileged user. The first start opens a setup page where you confirm the database, SQLite by default, and create the admin account.",
   "upstream": "https://about.gitea.com",
+  "license": "MIT",
   "categories": ["development"],
   "variables": [
     {

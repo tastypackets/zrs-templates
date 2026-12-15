@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "postgres",
-  "version": 1,
+  "version": 2,
   "name": "PostgreSQL",
   "description": "Relational database server.",
   "about": "PostgreSQL is an open source object-relational database system that uses and extends the SQL language.",
   "upstream": "https://www.postgresql.org",
+  "license": "PostgreSQL",
   "categories": ["development"],
   "variables": [
     {

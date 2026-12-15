@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "ollama",
-  "version": 2,
+  "version": 3,
   "name": "Ollama",
   "description": "Local large language model server with an OpenAI-compatible API.",
   "about": "Runs open-weight language models on your own hardware and serves them over an HTTP API on port 11434, with OpenAI-compatible routes under /v1. The container starts with no models. Pull one with ollama pull from the container console, or from any client pointed at the API.",
   "upstream": "https://ollama.com",
+  "license": "MIT",
   "categories": ["ai"],
   "variables": [
     {

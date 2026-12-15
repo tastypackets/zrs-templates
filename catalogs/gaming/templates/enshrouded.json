@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "enshrouded",
-  "version": 1,
+  "version": 2,
   "name": "Enshrouded",
   "description": "Dedicated server for the survival game Enshrouded.",
   "about": "Runs the Windows dedicated server on Linux x86-64 through Proton. Downloads the game on first startup. Settings and group passwords are reapplied on startup.",
   "upstream": "https://github.com/mbround18/enshrouded-docker",
+  "license": "proprietary",
   "categories": [
     "gaming"
   ],

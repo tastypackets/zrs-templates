@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "nginx",
-  "version": 2,
+  "version": 3,
   "name": "Nginx",
   "description": "Web server and reverse proxy.",
   "about": "Serves files from the site folder by default. Supply .conf files in the config folder to define a reverse proxy or other server settings. Nginx has no web UI.",
   "upstream": "https://nginx.org",
+  "license": "BSD-2-Clause",
   "categories": ["networking"],
   "variables": [
     {

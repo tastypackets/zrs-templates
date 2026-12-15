@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "registry",
-  "version": 2,
+  "version": 3,
   "name": "Distribution Registry",
   "description": "Private registry for container images.",
   "about": "An implementation of the OCI Distribution Specification for storing and distributing container images. It starts with no authentication, so anyone who can reach the port can push and pull. Container engines also reject a plain HTTP registry until it is listed as an insecure one on every client, so most setups either point the TLS fields at a certificate or put a reverse proxy in front.",
   "upstream": "https://distribution.github.io/distribution/",
+  "license": "Apache-2.0",
   "categories": ["development"],
   "variables": [
     {

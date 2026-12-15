@@ -3,11 +3,12 @@
   "format_version": 1,
   "kind": "container-app",
   "id": "traefik",
-  "version": 2,
+  "version": 3,
   "name": "Traefik",
   "description": "Reverse proxy that routes incoming traffic to your containers and manages their TLS certificates.",
   "about": "Routes traffic using labels on your application containers and can request Let's Encrypt certificates. Set hostname or path rules with traefik.http.routers labels. Traefik and the target containers must share a network.",
   "upstream": "https://traefik.io",
+  "license": "MIT",
   "categories": ["networking"],
   "variables": [
     {
